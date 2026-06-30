@@ -1,0 +1,27 @@
+services:
+  odoo-peminjaman-buku:
+    container_name: peminjaman-buku
+    image: odoo:19.0
+    command: odoo
+    env_file: .env
+    volumes:
+      - ./etc/odoo:/etc/odoo
+      - ./addons:/mnt/extra-addons
+      - ./var/lib/odoo:/var/lib/odoo
+    ports:
+      - "8071:8069"
+    depends_on:
+      - odoo-peminjaman-buku-postgres
+    networks:
+      - peminjaman-buku-network
+  odoo-peminjaman-buku-postgres:
+    container_name: peminjaman-buku-postgres
+    image: postgres:16.1
+    env_file: .env
+    volumes:
+      - ./var/lib/postgresql/data/pgdata:/var/lib/postgresql/data
+    networks:
+      - peminjaman-buku-network
+networks:
+  peminjaman-buku-network:
+    driver: bridge

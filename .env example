@@ -1,0 +1,15 @@
+#odoo samakan user dan password dengan postgres
+HOST=
+USER=
+PASSWORD=
+
+#odoo-postgres
+POSTGRES_HOST=
+POSTGRES_USER=
+POSTGRES_PASSWORD=
+PGDATA=
+
+# ODOO_DATABASE_NAME=
+# MASTER_DATA=
+# EMAIL_DATA=
+# PASSWORD_DATA=

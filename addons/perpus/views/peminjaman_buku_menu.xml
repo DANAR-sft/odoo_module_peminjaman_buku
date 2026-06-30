@@ -1,0 +1,8 @@
+<odoo>
+    <menuitem id="peminjaman_buku_root" name="Peminjaman Buku">
+        <menuitem id="peminjaman_buku_first_level_menu" name="Peminjaman">
+            <menuitem id="peminjaman_buku_menu_action" action="peminjaman_buku_action"
+                name="Buku" />
+        </menuitem>
+    </menuitem>
+</odoo>
